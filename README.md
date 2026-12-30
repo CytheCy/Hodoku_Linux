@@ -1,18 +1,28 @@
-Hodoku is a solver/generator/trainer/analyzer for standard sudoku. It is written in
-Java/Swing and should therefore run on any platform supported by Java (tested
-on Windows and Linux - Ubuntu/GTK+-LAF). Since it is written in Java the
-Java Runtime Environment (JRE) version 1.8 or higher must be installed on your computer
-before you can run Hodoku. The JRE am be downloaded from 
-http://www.oracle.com/technetwork/java/javase/downloads/index.html
+# Hodoku Linux
+
+Hodoku is a Sudoku game and solver. This repository includes a Linux desktop
+interface in `hodoku_qt/`, written in Python with PySide6. Linux install packages
+are planned; for now, run the app from the source checkout:
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install PySide6
+.venv/bin/python -m hodoku_qt
+```
+
+Use Python 3.10 or newer. The original Java/Swing project remains in `src/` for
+reference and development.
+
+## Original Java project
+
+The Java version requires a Java Runtime Environment (JRE) version 1.8 or newer.
 
 ![screenshot](https://raw.githubusercontent.com/PseudoFish/Hodoku/master/showcase/showcase.png)
 
 Available languages: English and German
 
-For all Windows versions hodoku.exe is the preferred program version. For all other
-operating systems Hodoku.jar has to be used. Hodoku uses rather a lot of memory
-(especially if you use the "Find all available steps" feature). The recommended way
-to run Hodoku is:
+Hodoku uses rather a lot of memory (especially if you use the "Find all
+available steps" feature). To run a built Java JAR:
 
 	java -Xmx512m -jar Hodoku.jar
 
